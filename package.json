@@ -1,0 +1,14 @@
+{
+  "name": "sentry-noc-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Frontend SENTRY NOC com monitor SIP agendado no Netlify",
+  "scripts": {
+    "test": "node --test",
+    "build": "node --check netlify/functions/sentry-monitor.mjs && node --check netlify/functions/_monitor-core.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15"
+  }
+}
